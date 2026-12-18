@@ -1073,3 +1073,33 @@ select {
     display: flex;
     align-items: center;
 }
+
+.testimonial-initials {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #e0f2fe;
+    color: #164e63;
+    font: 600 15px system-ui, sans-serif;
+}
+
+/* Keep the navigation links reachable above the decorative globe. */
+.menumenu {
+    position: relative;
+    z-index: 1;
+}
+
+.me {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+    padding-inline-start: 0;
+}
+
+@media (max-width: 640px) {
+    .me li {
+        font-size: 1rem;
+        padding-right: 0.8rem;
+    }
+}
